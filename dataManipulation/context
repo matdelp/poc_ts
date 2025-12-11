@@ -1,0 +1,1 @@
+That's My data, I want to convert it to an object where the key is the category and the value is a list of {time:Date,value:number}
